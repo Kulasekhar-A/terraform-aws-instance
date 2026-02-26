@@ -10,7 +10,7 @@
 * sg_ids - (Required) list of string type , user must provide list of security group ids instance we have.
 * tags - (Optional) map type , user can provide the tags they want to have
 
-## Oututs
+## Outputs
 * instance_id - ID of the instance created
 * public_ip - Public_IP of the instance created
 * private_ip - Private_IP of the instance created
